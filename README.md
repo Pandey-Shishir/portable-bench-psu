@@ -240,23 +240,3 @@ Clockwise increases for both CV and CC trimmers. 15 to 25 turn pots need many fu
 7. Replace fast-blow fuse with T3A slow-blow
 8. Tidy perfboard wiring
 
----
-
-## Repository Structure
-
-```
-bench-psu/
-├── README.md
-├── docs/
-│   ├── bench_psu_project_full.docx   Full project documentation
-│   └── bench_psu_project_summary.md  Quick reference summary
-└── firmware/
-    └── bench_psu_monitor/
-        └── bench_psu_monitor.ino     ESP32 firmware (Stage 2)
-```
-
----
-
-## Licence
-
-MIT
